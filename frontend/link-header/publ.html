@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/frontend/CSS/index.css">
+    <link rel="stylesheet" href="/frontend/CSS/publ.css">
+    <title>Арт-хаб - Опубликованные</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="headlogo">
+            <a href="../index.html">
+                <img src="../pictures/logo.png" alt="logo">
+            </a>
+        </div>
+        <nav class="menu">
+            <ul class="nav-list">
+                <li><a href="../link-header/fav.html">Избранное</a></li>
+                <li><a style="color: darkred;" href="../link-header/publ.html">Опубликованные</a></li>
+                <li><a href="../link-header/calendar.html">Календарь предстоящих событий</a></li>
+                <li><a href="../link-header/account.html">Аккаунт</a></li>
+                <li><button class="add" id="modalbtn" title="Добавить пост">+</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-wrapper">
+        
+        <section class="page-intro">
+            <h1>Опубликованные</h1>
+        </section>
+
+        <section class="posts-section">
+            <div class="posts-grid">
+                <article class="post-card">
+                    <div class="post-card-image">
+                        <div class="image-placeholder">
+                            <img src="/frontend/pictures/yel.jpg" alt="morning">
+                        </div>
+                    </div>
+                    <div class="post-card-content">
+                        <h4>Утренний натюрморт</h4>
+                        <p>Акварельный этюд, написанный в лучах раннего солнца. Эксперименты со светотенью и лессировкой...</p>
+                        <span class="post-date">3 июня 2026</span>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-card-image">
+                        <div class="image-placeholder">
+                            <img src="/frontend/pictures/bal.jpeg" alt="ballet">
+                        </div>
+                    </div>
+                    <div class="post-card-content">
+                        <h4>Вдохновение маслом</h4>
+                        <p>Первые наброски для будущей выставки в рамках проекта «Арт-Хаб». Холст, крупный мазок.</p>
+                        <span class="post-date">1 июня 2026</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+</main>
+<footer class="footer">
+    <div class="footcont">
+        <div class="footlog">Арт-хаб</div>
+            <a href="../about.html">О проекте</a></li>
+        <p class="footer-copy">&copy; 2026 Арт-хаб. Все права защищены.</p>
+    </div>
+</footer>
+<!--Код модального окна-->
+<div class="modal" id="modal">
+        <div class="mdcont">
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+            <h2>Новый пост</h2>
+            <form id="postForm">
+                <input type="text" id="titleInput" placeholder="Заголовок поста" required>
+                <div class="form-group">
+                <label for="post-image" class="file-input-label" id="file-label">
+                    📎 Выберите картинку (JPG, PNG)
+                </label>
+                <input type="file" id="post-image" name="image" accept="image/*" required>
+            </div>
+                <textarea id="contentInput" rows="5" placeholder="Текст поста..." required></textarea>
+                <button type="submit">Опубликовать</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/frontend/scriptsJS/valid-modal-inPUBL.js"></script>
+</body>
+</html>

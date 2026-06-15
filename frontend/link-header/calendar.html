@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/frontend/CSS/index.css">
+    <link rel="stylesheet" href="/frontend/CSS/calendar.css">
+    <title>Арт-хаб - форум для художественных деятелей</title>
+    <script src="/frontend/scriptsJS/form-reg-event.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="headlogo">
+            <a href="../index.html">
+                <img src="../pictures/logo.png" alt="logo">
+            </a>
+        </div>
+        <nav class="menu">
+            <ul class="nav-list">
+                <li><a href="../link-header/fav.html">Избранное</a></li>
+                <li><a href="../link-header/publ.html">Опубликованные</a></li>
+                <li><a style="color: darkred;" href="../link-header/calendar.html">Календарь предстоящих событий</a></li>
+                <li><a href="../link-header/account.html">Аккаунт</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-wrapper">
+        <h1>Календарь предстоящих событий</h1>
+        
+        <div class="calendar-grid">
+            
+            <div class="event-card">
+                <div>
+                    <span class="event-date">15 июня, 18:00</span>
+                    <h2 class="event-title">Выставка «Свет и Тень»</h2>
+                    <p class="event-desc">Открытие экспозиции современных художников-акварелистов в главном зале галереи.</p>
+                </div>
+                <button>Участвовать</button>
+            </div>
+
+            <div class="event-card">
+                <div>
+                    <span class="event-date">22 июня, 14:00</span>
+                    <h2 class="event-title">Мастер-класс по масляной живописи</h2>
+                    <p class="event-desc">Изучаем технику работы мастихином и создание объемных фактур на холсте.</p>
+                </div>
+                <button>Участвовать</button>
+            </div>
+
+            <div class="event-card">
+                <div>
+                    <span class="event-date">29 июня, 19:30</span>
+                    <h2 class="event-title">Лекция: Искусство авангарда</h2>
+                    <p class="event-desc">Разбор ключевых направлений, манифестов и влияния авангарда на современный дизайн.</p>
+                </div>
+                <button>Участвовать</button>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footcont">
+            <div class="footlog">Арт-хаб</div>
+            <a href="../about.html">О проекте</a>
+            <p class="footer-copy">&copy; 2026 Арт-хаб. Все права защищены.</p>
+        </div>
+</footer>
+<div id="registerModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2 id="modalEventTitle">Регистрация на событие</h2>
+        <form id="registrationForm">
+            <input type="hidden" id="eventInput" name="eventName">
+            
+            <div class="form-group">
+                <label for="userName">Ваше имя и фамилия</label>
+                <input type="text" id="userName" required placeholder="Иван Иванов">
+            </div>
+            
+            <div class="form-group">
+                <label for="userEmail">Электронная почта</label>
+                <input type="email" id="userEmail" required placeholder="example@mail.ru">
+            </div>
+
+            <div class="form-group">
+                <label for="userPhone">Номер телефона</label>
+                <input type="tel" id="userPhone" required placeholder="+7 (999) 000-00-00">
+            </div>
+            
+            <button type="submit" class="submit-btn">Подтвердить запись</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

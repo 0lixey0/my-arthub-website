@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/frontend/CSS/index.css">
+    <link rel="stylesheet" href="/frontend/CSS/fav.css">
+    <title>Арт-хаб - форум для художественных деятелей</title>
+</head>
+<body>
+    <header class="header">
+        <div class="headlogo">
+            <img src="../frontend/pictures/logo.png" alt="logo">
+        </div>
+        <nav class="menu">
+            <ul class="nav-list">
+                <li><a href="link-header/fav.html">Избранное</a></li>
+                <li><a href="link-header/publ.html">Опубликованные</a></li>
+                <li><a href="link-header/calendar.html">Календарь предстоящих событий</a></li>
+                <li><a href="link-header/account.html">Аккаунт</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="publications">
+            <h2 class="section-title">Популярные публикации за последнее время</h2>
+            <div class="publications-grid">
+                <div class="publs">
+                    <article class="publ-card">
+                        <div class="publ-image">                       
+                            <img src="../frontend/pictures/uspic.jpg" alt="Превью новости">
+                        </div>
+                    <div class="about">
+                    <h3>Березки</h3>
+                    <div class="acc" >beautifulgang, <span class="date-publ">30 января, 2026</span></div>
+                    <p>Всем привет! Это моя первая работа, написанная на мастер-классе по живописи от Арт-хаб.
+                    Всем рекомендую записаться и поучавствовать!!!</p>
+                    <div class="icons">
+                        <i class='bx bx-heart' id="heart"></i>
+                    </div>
+                    </div>
+                    </article>
+
+                    <article class="publ-card">
+                        <div class="publ-image">                       
+                            <img src="../frontend/pictures/steele.jpg" alt="Превью новости">
+                        </div>
+                    <div class="about">
+                    <h3>Туда-сюда. И туда</h3>
+                    <div class="acc" >Автор, <span class="date-publ">30 января, 2026</span></div>
+                    <p>Оцените! Работал 5 часов за ней</p>
+                    <div class="icons">
+                        <i class='bx bx-heart' id="heart"></i>
+                        </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="news"> 
+            <h2 class="section-title">Последние новости</h2>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="./pictures/gallery.jpg" alt="Превью новости">
+                    </div>
+                    <div class="news-content">
+                        <span class="date">30 января, 2026</span>
+                        <h3>Открытие зала современного искусства в Третьяковке</h3>
+                        <p>Бесплатные* экскурсии по новому залу Третьяковской галереи. Не пропустите!</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="./pictures/graff.jpg" alt="Превью новости">
+                    </div>
+                    <div class="news-content">
+                        <span class="date">9 апреля, 2026</span>
+                        <h3>Михаил Обрычко вернулся!</h3>
+                        <p>Возращение легендарного стрит-арт художника. Новые шедевры или скандалы? Подробнее читайте <a href="#" class="here">здесь</a>.</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="./pictures/stop.webp" id="stop" alt="Превью новости">
+                    </div>
+                    <div class="news-content">
+                        <span class="date">1 июня, 2026</span>
+                        <h3>Изменение в законе. Не пропусти!</h3>
+                        <p>Исключена демонстрация веществ, запрет дискредитации традиционных ценностей, и много другое читай на портале <a href="#" class="here">"News-ру"</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        
+        <section class="event"> 
+            <h2 class="section-title">Предстоящие события</h2>
+            <div class="event-grid">
+                <article class="event-card">
+                    <div class="event-content">
+                        <h3>Мастер-класс "Природное открытие"</h3>
+                        <p>Мастер-класс и экскурсия по экотропе "Долина реки Выбья" и по Лужской губе.</p>
+                        <p><span class="date" id="current-date"></span></p>
+                        <a href="/frontend/link-header/calendar.html">Подробнее...</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+<footer class="footer">
+    <div class="footcont">
+        <div class="footlog">Арт-хаб</div>
+            <a href="link-header/about.html">О проекте</a></li>
+        <p class="footer-copy">&copy; 2026 Арт-хаб. Все права защищены.</p>
+    </div>
+</footer>
+    <script src="scriptsJS/index.js"></script>
+</body>
+</html>
